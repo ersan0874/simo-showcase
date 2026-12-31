@@ -11,6 +11,8 @@
   <img alt="By Toraj Mohseni" src="https://img.shields.io/badge/by-Toraj%20Mohseni-blue">
 </p>
 
+<p align="center"><img src="assets/home.jpg" alt="Simo home screen" width="360"></p>
+
 Simo looks like Duolingo: short lessons, practice and repetition. But what we built is the learning engine itself. The engine is not tied to one subject; pour any educational content or course into it and Simo teaches exactly that, in the same interactive way. Its first course is language learning, but it is not meant to stay limited to language.
 
 The name "Simo" is short for "Simurgh", the symbol of knowledge. That is why we chose it.
@@ -22,6 +24,7 @@ Built by [Toraj Mohseni](https://torajmohseni.ir) — I design and develop the e
 - [The problem](#the-problem)
 - [How it works](#how-it-works)
 - [Features](#features)
+- [Gallery](#gallery)
 - [What the admin panel can do](#what-the-admin-panel-can-do)
 - [Architecture and technology](#architecture-and-technology)
 - [Status and roadmap](#status-and-roadmap)
@@ -50,6 +53,18 @@ Building an interactive learning app for every subject from scratch is expensive
 | Interactive practice and repetition | Learning by doing, not only reading |
 | Android app | Learn on the phone, anywhere, anytime |
 | Content admin panel | Courses and lessons managed without touching code |
+
+## Gallery
+
+| Home | Learning path | Lesson |
+| --- | --- | --- |
+| ![Home](assets/home.jpg) | ![Path](assets/path.jpg) | ![Lesson](assets/lesson.jpg) |
+| Daily goal and word of the day | Chapters and lessons | Practice and review |
+
+| Club | Friends | Sign in |
+| --- | --- | --- |
+| ![Club](assets/club.jpg) | ![Friends](assets/friends.jpg) | ![Login](assets/login.jpg) |
+| Progress and daily quests | Invites and duo challenge | Sign in to Simo |
 
 ## What the admin panel can do
 
